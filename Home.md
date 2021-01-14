@@ -17,4 +17,4 @@ Processor 2.5 GHz Quad-Core Intel Core i5
 
 Memory 8.0 GB 2133 MHz 
 
-
+![image] (https://github.com/guyShimoni/EX3-Directed-Weighted-Graph/blob/main/Comparison-graph.png)
